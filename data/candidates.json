@@ -1,6 +1,42 @@
 {
   "policies": [
     {
+      "title": "国家卫生健康委办公厅关于开展医疗机构医师附条件注册康...",
+      "issuer": "辽宁省卫生健康委员会",
+      "document_no": "",
+      "issue_date": "2026-11-23",
+      "region": "辽宁",
+      "source_url": "https://wsjk.ln.gov.cn/wsjk/zfxxgk/zc/gjjwj/2026113017304195354/index.shtml",
+      "source_label": "辽宁卫健委国家级文件"
+    },
+    {
+      "title": "国家卫生健康委办公厅关于加强生育友好医院和儿童友好医...",
+      "issuer": "辽宁省卫生健康委员会",
+      "document_no": "",
+      "issue_date": "2026-11-23",
+      "region": "辽宁",
+      "source_url": "https://wsjk.ln.gov.cn/wsjk/zfxxgk/zc/gjjwj/2026113017261263423/index.shtml",
+      "source_label": "辽宁卫健委国家级文件"
+    },
+    {
+      "title": "国家卫生健康委关于命名第二批全国医养结合示范县（市、...",
+      "issuer": "辽宁省卫生健康委员会",
+      "document_no": "",
+      "issue_date": "2026-11-23",
+      "region": "辽宁",
+      "source_url": "https://wsjk.ln.gov.cn/wsjk/zfxxgk/zc/gjjwj/2026113017360438343/index.shtml",
+      "source_label": "辽宁卫健委国家级文件"
+    },
+    {
+      "title": "关于印发医防协同高效推动医疗机构传染病防控工作指导意...",
+      "issuer": "辽宁省卫生健康委员会",
+      "document_no": "",
+      "issue_date": "2026-11-23",
+      "region": "辽宁",
+      "source_url": "https://wsjk.ln.gov.cn/wsjk/zfxxgk/zc/gjjwj/2026113017245978703/index.shtml",
+      "source_label": "辽宁卫健委国家级文件"
+    },
+    {
       "title": "关于成立世界人工智能合作组织的协定",
       "issuer": "全国人民代表大会常务委员会",
       "document_no": "",
@@ -46,6 +82,15 @@
       "source_label": "器械长三角分中心指导原则征求意见稿"
     },
     {
+      "title": "国家卫生健康委办公厅关于印发胸外科等2个专业医疗质量控...",
+      "issuer": "辽宁省卫生健康委员会",
+      "document_no": "",
+      "issue_date": "2026-11-11",
+      "region": "辽宁",
+      "source_url": "https://wsjk.ln.gov.cn/wsjk/zfxxgk/zc/gjjwj/2026113016475238512/index.shtml",
+      "source_label": "辽宁卫健委国家级文件"
+    },
+    {
       "title": "关于公开征求《牙科基台产品注册审查指导原则（征求意见稿）》等3项医疗器械注册审查指导原则意见的通知",
       "issuer": "国家药品监督管理局医疗器械技术审评检查长三角分中心",
       "document_no": "",
@@ -53,6 +98,15 @@
       "region": "全国",
       "source_url": "https://www.ydcmdei.org.cn/article/1004",
       "source_label": "器械长三角分中心指导原则征求意见稿"
+    },
+    {
+      "title": "关于印发《医疗机构放射卫生监督执法工作规范》的通知",
+      "issuer": "辽宁省卫生健康委员会",
+      "document_no": "",
+      "issue_date": "2026-11-09",
+      "region": "辽宁",
+      "source_url": "https://wsjk.ln.gov.cn/wsjk/zfxxgk/zc/gjjwj/2026113016380050576/index.shtml",
+      "source_label": "辽宁卫健委国家级文件"
     },
     {
       "title": "通过个人信息保护合规审计服务认证的专业机构名单（第三批）",
@@ -181,15 +235,6 @@
       "source_label": "中央网信办数据治理"
     },
     {
-      "title": "国家卫生健康委员会办公厅 教育部办公厅 国家中医药管理...",
-      "issuer": "辽宁省卫生健康委员会",
-      "document_no": "",
-      "issue_date": "2026-08-18",
-      "region": "辽宁",
-      "source_url": "https://wsjk.ln.gov.cn/wsjk/zfxxgk/zc/gjjwj/2026090617220720635/index.shtml",
-      "source_label": "辽宁卫健委国家级文件"
-    },
-    {
       "title": "国家互联网信息办公室关于《大型个人信息处理者个人信息保护规定（征求意见稿）》公开征求意见的通知",
       "issuer": "国家互联网信息办公室",
       "document_no": "",
@@ -197,69 +242,6 @@
       "region": "全国",
       "source_url": "https://www.cac.gov.cn/2026-08/07/c_1787851071612596.htm",
       "source_label": "中央网信办数据治理"
-    },
-    {
-      "title": "国家卫生健康委办公厅关于印发医疗机构卒中中心建设与管...",
-      "issuer": "辽宁省卫生健康委员会",
-      "document_no": "",
-      "issue_date": "2026-07-28",
-      "region": "辽宁",
-      "source_url": "https://wsjk.ln.gov.cn/wsjk/zfxxgk/zc/gjjwj/2026080922102136675/index.shtml",
-      "source_label": "辽宁卫健委国家级文件"
-    },
-    {
-      "title": "关于印发医疗卫生强基工程中医药行动方案的通知",
-      "issuer": "辽宁省卫生健康委员会",
-      "document_no": "",
-      "issue_date": "2026-07-28",
-      "region": "辽宁",
-      "source_url": "https://wsjk.ln.gov.cn/wsjk/zfxxgk/zc/gjjwj/2026080914145712569/index.shtml",
-      "source_label": "辽宁卫健委国家级文件"
-    },
-    {
-      "title": "国家卫生健康委 国家中医药管理局 国家疾病预防控制局关...",
-      "issuer": "辽宁省卫生健康委员会",
-      "document_no": "",
-      "issue_date": "2026-07-14",
-      "region": "辽宁",
-      "source_url": "https://wsjk.ln.gov.cn/wsjk/zfxxgk/zc/gjjwj/2026080914331532190/index.shtml",
-      "source_label": "辽宁卫健委国家级文件"
-    },
-    {
-      "title": "国家卫生健康委办公厅关于加强居民连续用药管理工作的通...",
-      "issuer": "辽宁省卫生健康委员会",
-      "document_no": "",
-      "issue_date": "2026-07-10",
-      "region": "辽宁",
-      "source_url": "https://wsjk.ln.gov.cn/wsjk/zfxxgk/zc/gjjwj/2026080914310772172/index.shtml",
-      "source_label": "辽宁卫健委国家级文件"
-    },
-    {
-      "title": "国家卫生健康委办公厅关于开展老年合理用药促进行动（20...",
-      "issuer": "辽宁省卫生健康委员会",
-      "document_no": "",
-      "issue_date": "2026-07-08",
-      "region": "辽宁",
-      "source_url": "https://wsjk.ln.gov.cn/wsjk/zfxxgk/zc/gjjwj/2026080914292658822/index.shtml",
-      "source_label": "辽宁卫健委国家级文件"
-    },
-    {
-      "title": "国家卫生健康委关于印发营养指导员服务技术指南（试行）...",
-      "issuer": "辽宁省卫生健康委员会",
-      "document_no": "",
-      "issue_date": "2026-06-23",
-      "region": "辽宁",
-      "source_url": "https://wsjk.ln.gov.cn/wsjk/zfxxgk/zc/gjjwj/2026070215204648088/index.shtml",
-      "source_label": "辽宁卫健委国家级文件"
-    },
-    {
-      "title": "国家卫生健康委办公厅关于印发血站技术操作规程（2026版...",
-      "issuer": "辽宁省卫生健康委员会",
-      "document_no": "",
-      "issue_date": "2026-06-22",
-      "region": "辽宁",
-      "source_url": "https://wsjk.ln.gov.cn/wsjk/zfxxgk/zc/gjjwj/2026070215022620516/index.shtml",
-      "source_label": "辽宁卫健委国家级文件"
     },
     {
       "title": "北京市胶体金体外诊断试剂生产质量管理规范检查指南（2026版）",
