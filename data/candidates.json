@@ -1,6 +1,15 @@
 {
   "policies": [
     {
+      "title": "交通运输部办公厅 国家数据局综合司 关于开展交通运输行业高质量数据集建设 “百数争先”创新行动的通知",
+      "issuer": "国家数据局",
+      "document_no": "",
+      "issue_date": "2026-12-16",
+      "region": "全国",
+      "source_url": "https://www.nda.gov.cn/sjj/zwgk/tzgg/1216/20261216112727996209360_pc.html",
+      "source_label": "国家数据局通知公告"
+    },
+    {
       "title": "国家数据局综合司关于《关于完善数据规则 赋能人工智能创新发展的若干意见（公开征求意见稿）》公开征求意见情况的通告",
       "issuer": "国家数据局",
       "document_no": "",

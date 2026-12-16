@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "candidate_count": 44,
+  "candidate_count": 45,
   "status_counts": {
-    "pending": 44,
+    "pending": 45,
     "confirmed": 0,
     "rejected": 0
   },
@@ -10,6 +10,24 @@
   "status_edit_url": "https://github.com/yishupan/medical-ai-policy-pages-test/edit/main/data/candidate_status.json",
   "draft_tree_url": "https://github.com/yishupan/medical-ai-policy-pages-test/tree/main/pending_markdown",
   "candidates": [
+    {
+      "candidate_key": "CAND-7A84C8F3",
+      "source_url": "https://www.nda.gov.cn/sjj/zwgk/tzgg/1216/20261216112727996209360_pc.html",
+      "title": "交通运输部办公厅 国家数据局综合司 关于开展交通运输行业高质量数据集建设 “百数争先”创新行动的通知",
+      "issuer": "国家数据局",
+      "issue_date": "2026-12-16",
+      "region": "全国",
+      "source_label": "国家数据局通知公告",
+      "status": "pending",
+      "review_note": "",
+      "suggested_category": "E_医疗数据利用与流通",
+      "suggested_policy_id": "",
+      "draft_path": "pending_markdown/2026-12-16_国家数据局_交通运输部办公厅国家数据局综合司关于开展交通运输行业高质量数据集建设百数争先创新行动_7a84c8f3.md",
+      "status_label": "待确认",
+      "suggested_category_label": "医疗数据利用与流通",
+      "draft_url": "https://github.com/yishupan/medical-ai-policy-pages-test/blob/main/pending_markdown/2026-12-16_%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80_%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8%E5%8A%9E%E5%85%AC%E5%8E%85%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80%E7%BB%BC%E5%90%88%E5%8F%B8%E5%85%B3%E4%BA%8E%E5%BC%80%E5%B1%95%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E8%A1%8C%E4%B8%9A%E9%AB%98%E8%B4%A8%E9%87%8F%E6%95%B0%E6%8D%AE%E9%9B%86%E5%BB%BA%E8%AE%BE%E7%99%BE%E6%95%B0%E4%BA%89%E5%85%88%E5%88%9B%E6%96%B0%E8%A1%8C%E5%8A%A8_7a84c8f3.md",
+      "draft_edit_url": "https://github.com/yishupan/medical-ai-policy-pages-test/edit/main/pending_markdown/2026-12-16_%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80_%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8%E5%8A%9E%E5%85%AC%E5%8E%85%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80%E7%BB%BC%E5%90%88%E5%8F%B8%E5%85%B3%E4%BA%8E%E5%BC%80%E5%B1%95%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E8%A1%8C%E4%B8%9A%E9%AB%98%E8%B4%A8%E9%87%8F%E6%95%B0%E6%8D%AE%E9%9B%86%E5%BB%BA%E8%AE%BE%E7%99%BE%E6%95%B0%E4%BA%89%E5%85%88%E5%88%9B%E6%96%B0%E8%A1%8C%E5%8A%A8_7a84c8f3.md"
+    },
     {
       "candidate_key": "CAND-304E1F06",
       "source_url": "https://www.nda.gov.cn/sjj/zwgk/tzgg/1208/20261208201010852487976_pc.html",
