@@ -9,6 +9,20 @@
   },
   "candidates": [
     {
+      "candidate_key": "CAND-F100ED62",
+      "source_url": "https://www.shanghai.gov.cn/nw12344/20261223/57b7e1f7214842e1b39cb06ede790937.html",
+      "title": "上海市人民政府办公厅印发《上海市关于加快人工智能驱动创新创业生态建设的实施意见》的通知",
+      "issuer": "上海市人民政府",
+      "issue_date": "2026-12-23",
+      "region": "上海",
+      "source_label": "上海市人民政府政策文件",
+      "status": "pending",
+      "review_note": "",
+      "suggested_category": "G_地方试点",
+      "suggested_policy_id": "",
+      "draft_path": "pending_markdown/2026-12-23_上海市人民政府_上海市人民政府办公厅印发《上海市关于加快人工智能驱动创新创业生态建设的实施意见》的通_f100ed62.md"
+    },
+    {
       "candidate_key": "CAND-7A84C8F3",
       "source_url": "https://www.nda.gov.cn/sjj/zwgk/tzgg/1216/20261216112727996209360_pc.html",
       "title": "交通运输部办公厅 国家数据局综合司 关于开展交通运输行业高质量数据集建设 “百数争先”创新行动的通知",
