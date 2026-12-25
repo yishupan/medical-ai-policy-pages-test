@@ -9,6 +9,20 @@
   },
   "candidates": [
     {
+      "candidate_key": "CAND-5AA31B8A",
+      "source_url": "https://www.shanghai.gov.cn/nw12344/20261225/7ef8ec5ff695495b8b25c25f2ecdb50a.html",
+      "title": "上海市人民政府办公厅关于印发《健全上海市职工基本医疗保险门诊共济保障机制实施办法》的通知",
+      "issuer": "上海市人民政府",
+      "issue_date": "2026-12-25",
+      "region": "上海",
+      "source_label": "上海市人民政府政策文件",
+      "status": "pending",
+      "review_note": "",
+      "suggested_category": "G_地方试点",
+      "suggested_policy_id": "",
+      "draft_path": "pending_markdown/2026-12-25_上海市人民政府_上海市人民政府办公厅关于印发《健全上海市职工基本医疗保险门诊共济保障机制实施办法》的_5aa31b8a.md"
+    },
+    {
       "candidate_key": "CAND-F100ED62",
       "source_url": "https://www.shanghai.gov.cn/nw12344/20261223/57b7e1f7214842e1b39cb06ede790937.html",
       "title": "上海市人民政府办公厅印发《上海市关于加快人工智能驱动创新创业生态建设的实施意见》的通知",

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "candidate_count": 46,
+  "candidate_count": 47,
   "status_counts": {
-    "pending": 46,
+    "pending": 47,
     "confirmed": 0,
     "rejected": 0
   },
@@ -10,6 +10,24 @@
   "status_edit_url": "https://github.com/yishupan/medical-ai-policy-pages-test/edit/main/data/candidate_status.json",
   "draft_tree_url": "https://github.com/yishupan/medical-ai-policy-pages-test/tree/main/pending_markdown",
   "candidates": [
+    {
+      "candidate_key": "CAND-5AA31B8A",
+      "source_url": "https://www.shanghai.gov.cn/nw12344/20261225/7ef8ec5ff695495b8b25c25f2ecdb50a.html",
+      "title": "上海市人民政府办公厅关于印发《健全上海市职工基本医疗保险门诊共济保障机制实施办法》的通知",
+      "issuer": "上海市人民政府",
+      "issue_date": "2026-12-25",
+      "region": "上海",
+      "source_label": "上海市人民政府政策文件",
+      "status": "pending",
+      "review_note": "",
+      "suggested_category": "G_地方试点",
+      "suggested_policy_id": "",
+      "draft_path": "pending_markdown/2026-12-25_上海市人民政府_上海市人民政府办公厅关于印发《健全上海市职工基本医疗保险门诊共济保障机制实施办法》的_5aa31b8a.md",
+      "status_label": "待确认",
+      "suggested_category_label": "地方政策",
+      "draft_url": "https://github.com/yishupan/medical-ai-policy-pages-test/blob/main/pending_markdown/2026-12-25_%E4%B8%8A%E6%B5%B7%E5%B8%82%E4%BA%BA%E6%B0%91%E6%94%BF%E5%BA%9C_%E4%B8%8A%E6%B5%B7%E5%B8%82%E4%BA%BA%E6%B0%91%E6%94%BF%E5%BA%9C%E5%8A%9E%E5%85%AC%E5%8E%85%E5%85%B3%E4%BA%8E%E5%8D%B0%E5%8F%91%E3%80%8A%E5%81%A5%E5%85%A8%E4%B8%8A%E6%B5%B7%E5%B8%82%E8%81%8C%E5%B7%A5%E5%9F%BA%E6%9C%AC%E5%8C%BB%E7%96%97%E4%BF%9D%E9%99%A9%E9%97%A8%E8%AF%8A%E5%85%B1%E6%B5%8E%E4%BF%9D%E9%9A%9C%E6%9C%BA%E5%88%B6%E5%AE%9E%E6%96%BD%E5%8A%9E%E6%B3%95%E3%80%8B%E7%9A%84_5aa31b8a.md",
+      "draft_edit_url": "https://github.com/yishupan/medical-ai-policy-pages-test/edit/main/pending_markdown/2026-12-25_%E4%B8%8A%E6%B5%B7%E5%B8%82%E4%BA%BA%E6%B0%91%E6%94%BF%E5%BA%9C_%E4%B8%8A%E6%B5%B7%E5%B8%82%E4%BA%BA%E6%B0%91%E6%94%BF%E5%BA%9C%E5%8A%9E%E5%85%AC%E5%8E%85%E5%85%B3%E4%BA%8E%E5%8D%B0%E5%8F%91%E3%80%8A%E5%81%A5%E5%85%A8%E4%B8%8A%E6%B5%B7%E5%B8%82%E8%81%8C%E5%B7%A5%E5%9F%BA%E6%9C%AC%E5%8C%BB%E7%96%97%E4%BF%9D%E9%99%A9%E9%97%A8%E8%AF%8A%E5%85%B1%E6%B5%8E%E4%BF%9D%E9%9A%9C%E6%9C%BA%E5%88%B6%E5%AE%9E%E6%96%BD%E5%8A%9E%E6%B3%95%E3%80%8B%E7%9A%84_5aa31b8a.md"
+    },
     {
       "candidate_key": "CAND-F100ED62",
       "source_url": "https://www.shanghai.gov.cn/nw12344/20261223/57b7e1f7214842e1b39cb06ede790937.html",
