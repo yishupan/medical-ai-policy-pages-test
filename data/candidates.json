@@ -1,6 +1,15 @@
 {
   "policies": [
     {
+      "title": "以人工智能技术赋能代表履职尽责",
+      "issuer": "全国人民代表大会常务委员会",
+      "document_no": "",
+      "issue_date": "2026-12-29",
+      "region": "全国",
+      "source_url": "http://www.npc.gov.cn/npc/c30834/c2/c30834/202612/t20261229_459619.html",
+      "source_label": "全国人大法律"
+    },
+    {
       "title": "上海市人民政府办公厅关于印发《健全上海市职工基本医疗保险门诊共济保障机制实施办法》的通知",
       "issuer": "上海市人民政府",
       "document_no": "",
@@ -278,15 +287,6 @@
       "region": "北京",
       "source_url": "https://yjj.beijing.gov.cn/yjj/ztzl48/ylqxjgfwzn/jdjczn61/744038880/index.html",
       "source_label": "北京市药监局检查指南"
-    },
-    {
-      "title": "关于规范调整本市病理类医疗服务价格项目的通知",
-      "issuer": "上海市医疗保障局",
-      "document_no": "",
-      "issue_date": "2026-06-03",
-      "region": "上海",
-      "source_url": "https://ybj.sh.gov.cn/qtwj/20260603/f6f5ea9db6374333aecc5de6a26db119.html",
-      "source_label": "上海市医疗保障局其他文件"
     },
     {
       "title": "上海市人民政府办公厅关于印发《上海市促进高端医疗器械产业全链条发展行动方案》的通知",

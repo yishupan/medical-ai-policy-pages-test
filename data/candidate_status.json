@@ -9,6 +9,20 @@
   },
   "candidates": [
     {
+      "candidate_key": "CAND-99DC0885",
+      "source_url": "http://www.npc.gov.cn/npc/c30834/c2/c30834/202612/t20261229_459619.html",
+      "title": "以人工智能技术赋能代表履职尽责",
+      "issuer": "全国人民代表大会常务委员会",
+      "issue_date": "2026-12-29",
+      "region": "全国",
+      "source_label": "全国人大法律",
+      "status": "pending",
+      "review_note": "",
+      "suggested_category": "A_十五五与产业支持",
+      "suggested_policy_id": "",
+      "draft_path": "pending_markdown/2026-12-29_全国人民代表大会常务委员会_以人工智能技术赋能代表履职尽责_99dc0885.md"
+    },
+    {
       "candidate_key": "CAND-5AA31B8A",
       "source_url": "https://www.shanghai.gov.cn/nw12344/20261225/7ef8ec5ff695495b8b25c25f2ecdb50a.html",
       "title": "上海市人民政府办公厅关于印发《健全上海市职工基本医疗保险门诊共济保障机制实施办法》的通知",
@@ -441,20 +455,6 @@
       "suggested_category": "G_地方试点",
       "suggested_policy_id": "",
       "draft_path": "pending_markdown/2026-06-12_北京市药品监督管理局_北京市胶体金体外诊断试剂生产质量管理规范检查指南（2026版）_10b4315a.md"
-    },
-    {
-      "candidate_key": "CAND-1C15DBD8",
-      "source_url": "https://ybj.sh.gov.cn/qtwj/20260603/f6f5ea9db6374333aecc5de6a26db119.html",
-      "title": "关于规范调整本市病理类医疗服务价格项目的通知",
-      "issuer": "上海市医疗保障局",
-      "issue_date": "2026-06-03",
-      "region": "上海",
-      "source_label": "上海市医疗保障局其他文件",
-      "status": "pending",
-      "review_note": "",
-      "suggested_category": "G_地方试点",
-      "suggested_policy_id": "",
-      "draft_path": "pending_markdown/2026-06-03_上海市医疗保障局_关于规范调整本市病理类医疗服务价格项目的通知_1c15dbd8.md"
     },
     {
       "candidate_key": "CAND-CE13F9F7",
