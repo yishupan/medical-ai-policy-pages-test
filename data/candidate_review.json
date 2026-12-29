@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "candidate_count": 48,
+  "candidate_count": 47,
   "status_counts": {
-    "pending": 48,
+    "pending": 47,
     "confirmed": 0,
     "rejected": 0
   },
@@ -10,24 +10,6 @@
   "status_edit_url": "https://github.com/yishupan/medical-ai-policy-pages-test/edit/main/data/candidate_status.json",
   "draft_tree_url": "https://github.com/yishupan/medical-ai-policy-pages-test/tree/main/pending_markdown",
   "candidates": [
-    {
-      "candidate_key": "CAND-380608C7",
-      "source_url": "http://www.npc.gov.cn/npc/c30834/c2/c30834/202612/t20261228_459524.html",
-      "title": "银行业监督管理法修订草案三审 完善运用人工智能技术开展监管的规定",
-      "issuer": "全国人民代表大会常务委员会",
-      "issue_date": "2026-12-28",
-      "region": "全国",
-      "source_label": "全国人大法律",
-      "status": "pending",
-      "review_note": "",
-      "suggested_category": "A_十五五与产业支持",
-      "suggested_policy_id": "",
-      "draft_path": "pending_markdown/2026-12-28_全国人民代表大会常务委员会_银行业监督管理法修订草案三审完善运用人工智能技术开展监管的规定_380608c7.md",
-      "status_label": "待确认",
-      "suggested_category_label": "十五五与产业支持",
-      "draft_url": "https://github.com/yishupan/medical-ai-policy-pages-test/blob/main/pending_markdown/2026-12-28_%E5%85%A8%E5%9B%BD%E4%BA%BA%E6%B0%91%E4%BB%A3%E8%A1%A8%E5%A4%A7%E4%BC%9A%E5%B8%B8%E5%8A%A1%E5%A7%94%E5%91%98%E4%BC%9A_%E9%93%B6%E8%A1%8C%E4%B8%9A%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E6%B3%95%E4%BF%AE%E8%AE%A2%E8%8D%89%E6%A1%88%E4%B8%89%E5%AE%A1%E5%AE%8C%E5%96%84%E8%BF%90%E7%94%A8%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%8A%80%E6%9C%AF%E5%BC%80%E5%B1%95%E7%9B%91%E7%AE%A1%E7%9A%84%E8%A7%84%E5%AE%9A_380608c7.md",
-      "draft_edit_url": "https://github.com/yishupan/medical-ai-policy-pages-test/edit/main/pending_markdown/2026-12-28_%E5%85%A8%E5%9B%BD%E4%BA%BA%E6%B0%91%E4%BB%A3%E8%A1%A8%E5%A4%A7%E4%BC%9A%E5%B8%B8%E5%8A%A1%E5%A7%94%E5%91%98%E4%BC%9A_%E9%93%B6%E8%A1%8C%E4%B8%9A%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E6%B3%95%E4%BF%AE%E8%AE%A2%E8%8D%89%E6%A1%88%E4%B8%89%E5%AE%A1%E5%AE%8C%E5%96%84%E8%BF%90%E7%94%A8%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%8A%80%E6%9C%AF%E5%BC%80%E5%B1%95%E7%9B%91%E7%AE%A1%E7%9A%84%E8%A7%84%E5%AE%9A_380608c7.md"
-    },
     {
       "candidate_key": "CAND-5AA31B8A",
       "source_url": "https://www.shanghai.gov.cn/nw12344/20261225/7ef8ec5ff695495b8b25c25f2ecdb50a.html",
